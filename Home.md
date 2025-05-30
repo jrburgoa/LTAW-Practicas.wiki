@@ -25,6 +25,19 @@
   * Twitch: [Johann_LP](https://www.twitch.tv/johann_lp)
   * Tiktok: [Johann_lp4](https://www.tiktok.com/@johann_lp04)
 
-![](https://tenor.com/view/dog-sunset-javgag-gif-6354990519690233079)
+<img src="https://media1.tenor.com/m/WDF2NR0chPcAAAAd/dog-sunset-javgag.gif" width="200">
+
+## Equipo empleado
+
+|    | Procesador     | RAM    | Tarjeta Gráfica | Almacenamiento | Fuente de Poder | Placa Base    | Refrigeración  |Caja  |
+|------------|---------------|--------|----------------|---------------|---------------|------------|--------------|--------------|
+| Mi PC | AMD Ryzen 7 7700X 4.5 GHz | Corsair Vengeance RGB DDR5 White 6000MHz 32 GB 2x16GB CL30 | MSI GeForce RTX 5070 GAMING TRIO OC 12GB GDDR7 Reflex 2 RTX AI DLSS4 White | 1TB SSD NVMe  | Nfortec Sagitta X 850W 80 Plus Gold Full Modular A-RGB | MSI B650M GAMING PLUS WIFI | MSI MAG CORELIQUID A13 360 RGB  | NOX Hummer GLOCK ARGB|
 
 
+## Enlaces
+
+* [2024-2025 LTAW](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+
+## Licencia
+![image](https://github.com/user-attachments/assets/45e1c883-5d4e-4e78-aac6-fd48c406f29d)
