@@ -2,7 +2,7 @@
 - **[Documentación técnica](https://github.com/jrburgoa/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#documentaci%C3%B3n-t%C3%A9cnica)**
 - **[Servidor (Back-end)](https://github.com/jrburgoa/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#servidor-back-end)**
 - **[Servidor (Front-end)](https://github.com/jrburgoa/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#servidor-front-end)**
-- **[Manual de usuario]**
+- **[Manual de usuario](https://github.com/jrburgoa/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#manual-de-usuario)**
 
 
 ## Documentación Técnica
