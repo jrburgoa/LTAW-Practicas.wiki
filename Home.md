@@ -2,7 +2,7 @@
 
 # Índice
 
-* Documentación personal
+* [Documentación personal](https://github.com/jrburgoa/LTAW-Practicas/wiki#documentacion-personal)
 * [Equipo empleado](https://github.com/jrburgoa/LTAW-Practicas/wiki#equipo-empleado)
 * [Enlaces](https://github.com/jrburgoa/LTAW-Practicas/wiki#enlaces)
 * [Licencia.](https://github.com/jrburgoa/LTAW-Practicas/wiki#licencia)
