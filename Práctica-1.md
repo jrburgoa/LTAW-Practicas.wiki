@@ -6,15 +6,22 @@
 
 
 ## Documentación Técnica
+Este proyecto consiste en el desarrollo de una tienda online dedicada a la venta de **Tarjetas Gráficas NVIDIA**. 
+La idea es ofrecer un espacio donde los usuarios puedan conocer los modelos disponibles, sus especificaciones y realizar compras de forma sencilla. 
 
-
-
-## Documentación Técnica
+A continuación, se explica la estructura del sistema y cómo se han implementado sus diferentes componentes.
 
 ## Servidor (Back-end)
 
-## Servidor (Front-end)
+Para gestionar el servidor, vamos a usar **Node.js**, utilizando los módulos `http`, `fs` y `path`. El archivo principal es `tienda.js`, donde se configura el servidor web que escucha en el puerto **8001**, proporcionando los archivos necesarios a los usuarios. 
 
+Si algún recurso no está disponible, se redirige automáticamente a una página de error (`error.html`). También se incluye una función que imprime en la terminal detalles sobre los archivos solicitados, facilitando el seguimiento del tráfico en la tienda.
+
+
+## Servidor (Front-end)
+La interfaz visual de la tienda, llamada **NVIDIA GPUs**, está diseñada en `front-end.html`. Desde la página principal, los visitantes pueden ver los **diferentes modelos de tarjetas gráficas disponibles**, cada uno con su propia página (`gpu1.html`, `gpu2.html`, `gpu3.html`). 
+
+Cada producto cuenta con una **descripción detallada**, su **precio** y un **botón de regreso a la página principal**. La apariencia de la tienda está definida en `front-end.css`, donde se han diseñado los estilos para mejorar la experiencia del usuario.
 
 ## Manual de usuario
 
