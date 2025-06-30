@@ -31,7 +31,7 @@
 
 |    | Procesador     | RAM    | Tarjeta Gráfica | Almacenamiento | Fuente de Poder | Placa Base    | Refrigeración  |Caja  |
 |------------|---------------|--------|----------------|---------------|---------------|------------|--------------|--------------|
-| Mi PC | AMD Ryzen 7 7700X 4.5 GHz | Corsair Vengeance RGB DDR5 White 6000MHz 32 GB 2x16GB CL30 | MSI GeForce RTX 5070 GAMING TRIO OC 12GB GDDR7 Reflex 2 RTX AI DLSS4 White | 1TB SSD NVMe  | Nfortec Sagitta X 850W 80 Plus Gold Full Modular A-RGB | MSI B650M GAMING PLUS WIFI | MSI MAG CORELIQUID A13 360 RGB  | NOX Hummer GLOCK ARGB|
+| Mi PC | AMD Ryzen 7 7700X 4.5 GHz | Corsair Vengeance RGB DDR5 White 6000MHz 32 GB 2x16GB CL30 | MSI GeForce RTX 5070 GAMING TRIO OC 12GB GDDR7 Reflex 2 RTX AI DLSS4 White | 1TB SSD NVMe  | MSI Mag Core A850GL 850W 80 Plus Gold Full Modular A-RGB | MSI B650M GAMING PLUS WIFI | MSI MAG CORELIQUID A13 360 RGB  | NOX Hummer GLOCK ARGB|
 
 
 ## Enlaces
