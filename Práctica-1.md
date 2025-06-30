@@ -24,6 +24,15 @@ La interfaz visual de la tienda, llamada **NVIDIA GPUs**, está diseñada en `fr
 Cada producto cuenta con una **descripción detallada**, su **precio** y un **botón de regreso a la página principal**. La apariencia de la tienda está definida en `front-end.css`, donde se han diseñado los estilos para mejorar la experiencia del usuario.
 
 ## Manual de usuario
+Para empezar ejecutando el servidor, tenemos que iniciar **tienda.js**. Tenemos que abrir el terminal, acceder a la ubicación donde se ubica nuestro servidor y ejecutamos lo siguiente:
+
+`node tienda.js`
+
+Una vez realizado este paso, el servidor estará pendiente de las peticiones que le lleguen en el puerto establecido.
+
+Por ultimo nos dirigimos al navegador y buscamos la siguiente URL: [https://localhost:9090/](https://localhost:9090/)
+
+## CARACTERÍSTICAS DE MI PÁGINA WEB
 
 
 ## AUTOR
