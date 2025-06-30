@@ -34,8 +34,20 @@ Por ultimo nos dirigimos al navegador y buscamos la siguiente URL: [https://loca
 
 ## CARACTERÍSTICAS DE MI PÁGINA WEB
 
+* Aquí podemos ver la página principal:
+<img src="https://github.com/user-attachments/assets/0380e412-1d57-4601-b57c-7a963322ea7f" alt="Captura 1" width="800">
+
+* Si entramos en algún apartado haciendo "click" sobre el producto que nos interesa:
+<img src="https://github.com/user-attachments/assets/985efeb2-85ea-4e25-9ad5-3d9cbbf24745" alt="Captura 2" width="800">
+
+* Si queremos entrar en algún apartado y no tiene servicio, recibiremos un error:
+<img src="https://github.com/user-attachments/assets/bd68e77a-86ed-4b6e-96bb-c33d86b28d48" alt="Captura 3" width="800">
+
 
 ## AUTOR
 
+**JOHANN RAUL BURGOA ACHA**
 
 ## LICENCIA
+
+![image](https://github.com/user-attachments/assets/45e1c883-5d4e-4e78-aac6-fd48c406f29d)
