@@ -1,5 +1,5 @@
-<img src="https://github.com/user-attachments/assets/9434a32d-d487-4ee6-9e36-ca6a4b3ee933" alt="Portada width="800">
-<img src="https://github.com/user-attachments/assets/2c0404d6-8959-4200-8174-0d1c07254ced" alt="Portada width="800">
+<img src="https://github.com/user-attachments/assets/9434a32d-d487-4ee6-9e36-ca6a4b3ee933" alt="Portada" width="800">
+<img src="https://github.com/user-attachments/assets/2c0404d6-8959-4200-8174-0d1c07254ced" alt="Portada" width="800">
 
 # Índice
 
@@ -45,3 +45,34 @@
 4. No hace falta empaquetado final; se ejecuta directamente con Node/Electron.
 
 ---
+
+## Características
+
+La app extiende el servidor de la P3 añadiendo una GUI que concentra en un único sitio toda la información y control del chat.
+
+- **Panel de versiones**  
+  Muestra en tiempo real las versiones de:
+  - Node.js  
+  - Electron  
+  - Chrome (Chromium embebido)  
+  - La propia aplicación  
+
+<img src="https://github.com/user-attachments/assets/5315ae7e-780f-4071-a11a-5d7813aab1d9" alt="Version" width="200">
+
+- **Sección de usuarios conectados**  
+  Lista y cuenta cuántos están en línea, con indicador visual de presencia.  
+
+<img src="https://github.com/user-attachments/assets/c278a809-8360-40b9-ac61-43284527715a" alt="Version" width="200">
+
+- **Chat general**  
+  Reproduce en un área central todos los mensajes públicos que llegan al canal “general”.  
+  No incluye conversaciones privadas para mantener la privacidad.  
+<img src="https://github.com/user-attachments/assets/b4f42583-9688-4edf-b88f-db50d57e03b8" alt="Users" width="800">  
+
+- **Botones de prueba, envío y clear**  
+  - **Test**: dispara el mensaje fijo “Este es un mensaje de prueba” al canal general.  
+  - **Enviar**: toma el texto del input y lo remite a todos los clientes.
+  - **Clear**:Quita todos los mensajes para tener un chat más limpio.
+
+
+Con estas innovaciones, cualquier usuario de la red local podrá gestionar y supervisar el chat sin tocar la consola ni buscar URLs: todo queda accesible desde la ventana de escritorio.  
