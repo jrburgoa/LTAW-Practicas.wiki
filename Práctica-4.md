@@ -76,3 +76,44 @@ La app extiende el servidor de la P3 añadiendo una GUI que concentra en un úni
 
 
 Con estas innovaciones, cualquier usuario de la red local podrá gestionar y supervisar el chat sin tocar la consola ni buscar URLs: todo queda accesible desde la ventana de escritorio.  
+
+## Mejoras
+
+- **Código QR integrado**  
+  Al iniciar, la app genera un código QR que apunta a la dirección del servidor.  
+  Los usuarios solo escanean con el móvil y acceden al chat sin teclear IP ni puerto.
+
+- **Botón de Clear**  
+  Sirve para eliminar los mensajes que hay en el chat en ese momento para dejar un chat más limpio
+
+---
+
+## Documentación técnica
+
+**Estructura clave**  
+- `P4/P3/` – complementarios del main.js (userChat.html, css, js)
+- `P4/` – front original (Main.js)  
+- `renderer.html` – plantilla HTML  
+- `renderer.css` – estilos  
+- `renderer.js` – listeners IPC → actualiza el DOM  
+- `renderer_UI.js` – listeners UI → envía eventos al main  
+- `QR.png` –  carga del QR  
+- `main.js` – proceso principal (extiende `server.js` de la P3)  
+- `package.json` – dependencias y scripts
+
+***main.js***  
+- Arranca **Express+Socket.IO** (login, mensajes).  
+- Al iniciar el servidor crea la ventana Electron.  
+- Genera un QR y envía versiones/IP/puerto → renderer (via IPC).  
+- Reenvía cada mensaje y estado de usuarios al renderer (`genChat`, `usersCon`).
+
+## AUTOR
+
+**JOHANN RAUL BURGOA ACHA**
+
+## LICENCIA
+
+![image](https://github.com/user-attachments/assets/45e1c883-5d4e-4e78-aac6-fd48c406f29d)
+
+
+
