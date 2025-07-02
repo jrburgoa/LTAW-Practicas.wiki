@@ -121,7 +121,7 @@ El servidor los interpreta internamente y responde solo al emisor.
 
 ## AUTOR
 
-**JOHANN RAUL BURGOA ACHA**
+[JOHANN BURGOA](https://github.com/jrburgoa)
 
 ## LICENCIA
 
