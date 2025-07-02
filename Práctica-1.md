@@ -30,7 +30,7 @@ Para empezar ejecutando el servidor, tenemos que iniciar **tienda.js**. Tenemos 
 
 Una vez realizado este paso, el servidor estará pendiente de las peticiones que le lleguen en el puerto establecido.
 
-Por ultimo nos dirigimos al navegador y buscamos la siguiente URL: [https://localhost:9090/](https://localhost:8001/)
+Por ultimo nos dirigimos al navegador y buscamos la siguiente URL: [https://localhost:8001/](https://localhost:8001/)
 
 ## CARACTERÍSTICAS DE MI PÁGINA WEB
 
