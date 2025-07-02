@@ -19,7 +19,7 @@ Si algún recurso no está disponible, se redirige automáticamente a una págin
 
 
 ## Servidor (Front-end)
-La interfaz visual de la tienda, llamada **NVIDIA GPUs**, está diseñada en `front-end.html`. Desde la página principal, los visitantes pueden ver los **diferentes modelos de tarjetas gráficas disponibles**, cada uno con su propia página (`gpu1.html`, `gpu2.html`, `gpu3.html`). 
+La interfaz visual de la tienda, llamada **MSI GPUs STORE**, está diseñada en `front-end.html`. Desde la página principal, los visitantes pueden ver los **diferentes modelos de tarjetas gráficas disponibles**, cada uno con su propia página (`gpu1.html`, `gpu2.html`, `gpu3.html`). 
 
 Cada producto cuenta con una **descripción detallada**, su **precio** y un **botón de regreso a la página principal**. La apariencia de la tienda está definida en `front-end.css`, donde se han diseñado los estilos para mejorar la experiencia del usuario.
 
