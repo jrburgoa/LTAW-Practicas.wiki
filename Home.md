@@ -4,6 +4,7 @@
 
 * [Documentación personal](https://github.com/jrburgoa/LTAW-Practicas/wiki#documentaci%C3%B3n-personal)
 * [Equipo empleado](https://github.com/jrburgoa/LTAW-Practicas/wiki#equipo-empleado)
+* [Autor](https://github.com/jrburgoa/LTAW-Practicas/wiki#autor)
 * [Enlaces](https://github.com/jrburgoa/LTAW-Practicas/wiki#enlaces)
 * [Licencia.](https://github.com/jrburgoa/LTAW-Practicas/wiki#licencia)
 
@@ -33,6 +34,9 @@
 |------------|---------------|--------|----------------|---------------|---------------|------------|--------------|--------------|
 | Mi PC | AMD Ryzen 7 7700X 4.5 GHz | Corsair Vengeance RGB DDR5 White 6000MHz 32 GB 2x16GB CL30 | MSI GeForce RTX 5070 GAMING TRIO OC 12GB GDDR7 Reflex 2 RTX AI DLSS4 White | 1TB SSD NVMe  | MSI Mag Core A850GL 850W 80 Plus Gold Full Modular A-RGB | MSI B650M GAMING PLUS WIFI | MSI MAG CORELIQUID A13 360 RGB  | NOX Hummer GLOCK ARGB|
 
+## AUTOR ##
+
+[JOHANN BURGOA](https://github.com/jrburgoa)
 
 ## Enlaces
 
