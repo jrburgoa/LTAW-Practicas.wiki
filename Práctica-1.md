@@ -46,7 +46,7 @@ Por ultimo nos dirigimos al navegador y buscamos la siguiente URL: [https://loca
 
 ## AUTOR
 
-**JOHANN RAUL BURGOA ACHA**
+[JOHANN BURGOA](https://github.com/jrburgoa)
 
 ## LICENCIA
 
