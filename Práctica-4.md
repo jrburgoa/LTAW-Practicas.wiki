@@ -109,7 +109,7 @@ Con estas innovaciones, cualquier usuario de la red local podrá gestionar y sup
 
 ## AUTOR
 
-**JOHANN RAUL BURGOA ACHA**
+[JOHANN BURGOA](https://github.com/jrburgoa)
 
 ## LICENCIA
 
