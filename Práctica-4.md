@@ -107,7 +107,7 @@ Con estas innovaciones, cualquier usuario de la red local podrá gestionar y sup
 - Genera un QR y envía versiones/IP/puerto → renderer (via IPC).  
 - Reenvía cada mensaje y estado de usuarios al renderer (`genChat`, `usersCon`).
 
-## AUTOR
+## AUTOR ##
 
 [JOHANN BURGOA](https://github.com/jrburgoa)
 
