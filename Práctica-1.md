@@ -13,7 +13,7 @@ A continuación, se explica la estructura del sistema y cómo se han implementad
 
 ## Servidor (Back-end)
 
-Para gestionar el servidor, vamos a usar **Node.js**, utilizando los módulos `http`, `fs` y `path`. El archivo principal es `tienda.js`, donde se configura el servidor web que escucha en el puerto **8009**, proporcionando los archivos necesarios a los usuarios. 
+Para gestionar el servidor, vamos a usar **Node.js**, utilizando los módulos `http`, `fs` y `path`. El archivo principal es `tienda.js`, donde se configura el servidor web que escucha en el puerto **8001**, proporcionando los archivos necesarios a los usuarios. 
 
 Si algún recurso no está disponible, se redirige automáticamente a una página de error (`error.html`). También se incluye una función que imprime en la terminal detalles sobre los archivos solicitados, facilitando el seguimiento del tráfico en la tienda.
 
@@ -30,7 +30,7 @@ Para empezar ejecutando el servidor, tenemos que iniciar **tienda.js**. Tenemos 
 
 Una vez realizado este paso, el servidor estará pendiente de las peticiones que le lleguen en el puerto establecido.
 
-Por ultimo nos dirigimos al navegador y buscamos la siguiente URL: [https://localhost:9090/](https://localhost:9090/)
+Por ultimo nos dirigimos al navegador y buscamos la siguiente URL: [https://localhost:9090/](https://localhost:8001/)
 
 ## CARACTERÍSTICAS DE MI PÁGINA WEB
 
